@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo-List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Meine Todo-List</h1>
+        <p>Füge Aufgaben hinzu, bearbeite sie, markiere sie als erledigt oder filtere sie.</p>
+
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Neue Aufgabe eingeben..." required>
+            <select id="priority-select">
+                <option value="low">Niedrig</option>
+                <option value="medium">Mittel</option>
+                <option value="high">Hoch</option>
+            </select>
+            <button type="submit">Hinzufügen</button>
+        </form>
+
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Suche nach Aufgaben...">
+            <button id="sort-btn">Nach Priorität sortieren</button>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Alle</button>
+                <button class="filter-btn" data-filter="active">Offene</button>
+                <button class="filter-btn" data-filter="completed">Erledigte</button>
+            </div>
+        </div>
+
+        <ul id="todo-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

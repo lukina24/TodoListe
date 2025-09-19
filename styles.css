@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7fa; /* Angepasste Hintergrundfarbe: Hellblaues Cyan für Produktivität */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+form {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+input[type="text"], select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+select {
+    flex: 0.5;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+#search-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+#sort-btn {
+    margin-bottom: 10px;
+    background-color: #007bff;
+}
+
+#sort-btn:hover {
+    background-color: #0069d9;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: space-around;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background-color: #007bff;
+}
+
+.filter-btn:hover {
+    opacity: 0.9;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    transition: background-color 0.2s;
+}
+
+li.high {
+    background-color: #f8d7da;
+}
+
+li.medium {
+    background-color: #fff3cd;
+}
+
+li.low {
+    background-color: #d4edda;
+}
+
+li.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+li span {
+    flex: 1;
+}
+
+li input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+li button {
+    background-color: #dc3545;
+    margin-left: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+li button.edit {
+    background-color: #ffc107;
+}
+
+li button:hover {
+    opacity: 0.8;
+}
